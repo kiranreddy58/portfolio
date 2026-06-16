@@ -1,0 +1,83 @@
+[
+  {
+    "id": "predictive-maintenance",
+    "name": "Predictive Maintenance AI System",
+    "category": "ai",
+    "district": "ai-research",
+    "simulation": "factory-machine",
+    "description": "Built predictive maintenance platform using FastAPI, React, and Recharts for real-time monitoring. Engineered XGBoost + SMOTE model achieving 98.05% accuracy and 0.97 ROC-AUC.",
+    "highlights": ["98.05% accuracy", "0.97 ROC-AUC", "SHAP Explainable AI", "Real-time monitoring"],
+    "technologies": ["FastAPI", "React", "XGBoost", "SMOTE", "SHAP", "Recharts"],
+    "github": "https://github.com/kiranreddy58/Predictive_Maintenance_AI_For_Industrial_System.git",
+    "demo": "http://3.143.245.79:5173/"
+  },
+  {
+    "id": "studybrain",
+    "name": "StudyBrain AI",
+    "category": "ai",
+    "district": "ai-research",
+    "simulation": "floating-books",
+    "description": "AI-powered learning platform using React, FastAPI, and SQLite with mastery tracking, real-time analytics, and Multi-Modal RAG pipeline.",
+    "highlights": ["Multi-Modal RAG", "FAISS + ChromaDB", "Groq API Integration", "Adaptive Learning"],
+    "technologies": ["React", "FastAPI", "SQLite", "FAISS", "ChromaDB", "PyMuPDF", "OCR"],
+    "github": "https://github.com/kiranreddy58/StudyBrain-AI.git",
+    "demo": "http://3.142.70.111/"
+  },
+  {
+    "id": "ai-music-remix",
+    "name": "AI Music Remix System",
+    "category": "ai",
+    "district": "ai-research",
+    "simulation": "audio-wave",
+    "description": "AI music remix platform using React and FastAPI for mood-based audio transformation with OpenAI Whisper and Meta MusicGen.",
+    "highlights": ["OpenAI Whisper", "Meta MusicGen", "Async Processing", "Mood-based Remix"],
+    "technologies": ["React", "FastAPI", "Whisper", "MusicGen", "FFmpeg", "Librosa"],
+    "github": "https://github.com/kiranreddy58/AI_MUSIC_REMIX.git",
+    "demo": ""
+  },
+  {
+    "id": "tourist-safety",
+    "name": "Smart Tourist Safety System",
+    "category": "ai",
+    "district": "ai-research",
+    "simulation": "safety-map",
+    "description": "Digital safety routing system for tourist navigation with real-time alerts and route optimization algorithms for maximum safe navigation.",
+    "highlights": ["Real-time alerts", "Route optimization", "Safety scoring", "Graph algorithms"],
+    "technologies": ["React", "Python", "Machine Learning", "REST APIs"],
+    "github": "https://github.com/kiranreddy58/tourist_safety.git",
+    "demo": ""
+  },
+  {
+    "id": "quiz-platform",
+    "name": "Interactive Quiz Platform",
+    "category": "web",
+    "district": "software-dev",
+    "description": "React-based interactive quiz application with instant feedback, category customization, and score tracking. Built during frontend internship.",
+    "highlights": ["Dynamic UI rendering", "State management", "LocalStorage score persistence"],
+    "technologies": ["React", "JavaScript", "CSS", "REST APIs"],
+    "github": "https://github.com/kiranreddy58/quiz_application.git",
+    "demo": ""
+  },
+  {
+    "id": "elearning-portal",
+    "name": "E-Learning Hub Portal",
+    "category": "web",
+    "district": "software-dev",
+    "description": "A comprehensive e-learning platform frontend featuring course navigation, structured modules, and interactive resource panels.",
+    "highlights": ["Framer Motion animations", "Local progress tracking", "Responsive sidebar navigation"],
+    "technologies": ["React", "Framer Motion", "CSS", "HTML5"],
+    "github": "https://github.com/kiranreddy58/e-learn-platform-ui.git",
+    "demo": ""
+  },
+  {
+    "id": "chat-app",
+    "name": "Real-time Collaboration Chat",
+    "category": "web",
+    "district": "software-dev",
+    "description": "A collaborative instant messaging app with multiple channel rooms, active user indicators, and user typing notifications.",
+    "highlights": ["Socket.io real-time syncing", "Multiple messaging rooms", "Typing indicators"],
+    "technologies": ["React", "Node.js", "Express", "Socket.io"],
+    "github": "https://github.com/kiranreddy58/chat_application.git",
+    "demo": ""
+  }
+]

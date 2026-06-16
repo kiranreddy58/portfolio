@@ -1,0 +1,375 @@
+/* =============================
+   SCROLL CARD OVERLAY SYSTEM
+   Fixed 2D panel, always centered,
+   responsive & fits any screen.
+   ============================= */
+
+.scroll-card-overlay {
+  z-index: 1000;
+  pointer-events: auto;
+
+  /* Responsive width capped at comfortable reading width */
+  width: min(520px, calc(100vw - 32px));
+  max-height: min(68vh, 520px);
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* Scrollbar styling */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 255, 255, 0.2) transparent;
+
+  /* Glassmorphism card */
+  background: rgba(5, 8, 22, 0.88);
+  border: 1px solid rgba(0, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 18px 20px 14px;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow:
+    0 0 0 1px rgba(0, 255, 255, 0.06),
+    0 8px 40px rgba(0, 0, 0, 0.65),
+    0 0 60px rgba(0, 255, 255, 0.06);
+}
+
+.scroll-card-overlay::-webkit-scrollbar {
+  width: 4px;
+}
+.scroll-card-overlay::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 255, 0.2);
+  border-radius: 2px;
+}
+
+/* ---- Badge / Label ---- */
+.sc-badge {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  padding: 3px 10px;
+  border-radius: 4px;
+  border: 1px solid;
+  margin-bottom: 10px;
+}
+
+/* ---- Title ---- */
+.sc-title {
+  font-family: var(--font-display, sans-serif);
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: var(--cyan, #00ffff);
+  margin: 0 0 6px;
+  line-height: 1.25;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+/* ---- Subtitle / Role ---- */
+.sc-subtitle {
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0 0 4px;
+}
+
+/* ---- Period / Date ---- */
+.sc-period {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.38);
+  font-family: var(--font-mono, monospace);
+  margin: 0 0 10px;
+}
+
+/* ---- Description ---- */
+.sc-desc {
+  font-size: clamp(0.82rem, 1.8vw, 0.95rem);
+  color: rgba(255, 255, 255, 0.68);
+  line-height: 1.55;
+  margin: 8px 0 12px;
+}
+
+/* ---- Stat Row ---- */
+.sc-stat-row {
+  display: flex;
+  gap: 16px;
+  margin: 12px 0;
+}
+.sc-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sc-stat-label {
+  font-size: 0.68rem;
+  color: rgba(255, 255, 255, 0.35);
+  font-family: var(--font-mono, monospace);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.sc-stat-value {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* ---- Highlights Chips ---- */
+.sc-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+.sc-highlight-chip {
+  font-size: 0.72rem;
+  padding: 3px 9px;
+  border: 1px solid;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  font-family: var(--font-mono, monospace);
+}
+
+/* ---- Tech Tags ---- */
+.sc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 10px 0;
+}
+.sc-tag {
+  font-size: 0.68rem;
+  padding: 2px 8px;
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 3px;
+  background: rgba(0, 255, 255, 0.04);
+  color: rgba(0, 255, 255, 0.8);
+  font-family: var(--font-mono, monospace);
+}
+
+/* ---- List ---- */
+.sc-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 12px;
+}
+.sc-list li {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 3px 0 3px 16px;
+  position: relative;
+  line-height: 1.45;
+}
+.sc-list li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: #00ffff;
+}
+
+/* ---- Links ---- */
+.sc-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.sc-link {
+  padding: 5px 14px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.78rem;
+  color: var(--cyan, #00ffff);
+  text-decoration: none;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 4px;
+  transition: all 0.2s;
+  background: rgba(0, 255, 255, 0.05);
+}
+.sc-link:hover {
+  background: rgba(0, 255, 255, 0.15);
+  box-shadow: 0 0 12px rgba(0, 255, 255, 0.25);
+}
+.sc-link-demo {
+  color: #00ffaa;
+  border-color: rgba(0, 255, 170, 0.3);
+  background: rgba(0, 255, 170, 0.05);
+}
+.sc-link-demo:hover {
+  background: rgba(0, 255, 170, 0.12);
+}
+
+/* ---- Hints (overview) ---- */
+.sc-hints {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+.sc-hint {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.4);
+  font-family: var(--font-mono, monospace);
+}
+
+/* ---- Timeline ---- */
+.sc-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+.sc-tl-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.sc-tl-year {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.9rem;
+  font-weight: 700;
+  min-width: 42px;
+  flex-shrink: 0;
+}
+.sc-tl-text {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.4;
+}
+
+/* ---- Achievements ---- */
+.sc-achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+.sc-achievement-item {
+  border-left: 2px solid #ffd700;
+  padding-left: 10px;
+}
+.sc-achievement-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #ffd700;
+  margin-bottom: 2px;
+}
+.sc-achievement-desc {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 2px;
+}
+.sc-achievement-date {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.35);
+  font-family: var(--font-mono, monospace);
+}
+
+/* ---- Progress Dots ---- */
+.sc-progress-dots {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  flex-wrap: wrap;
+}
+.sc-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.sc-dot:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+.sc-dot-active {
+  background: var(--cyan, #00ffff);
+  box-shadow: 0 0 6px rgba(0, 255, 255, 0.6);
+  width: 16px;
+  border-radius: 3px;
+}
+
+/* ---- Light Theme Overrides ---- */
+.light-theme .scroll-card-overlay {
+  background: rgba(240, 248, 255, 0.88);
+  border-color: rgba(0, 102, 170, 0.2);
+  box-shadow:
+    0 8px 40px rgba(0, 70, 150, 0.12),
+    0 0 60px rgba(0, 102, 170, 0.06);
+  color: #1a2035;
+}
+.light-theme .sc-title {
+  color: #0066aa;
+  text-shadow: none;
+}
+.light-theme .sc-desc {
+  color: rgba(26, 32, 53, 0.75);
+}
+.light-theme .sc-list li {
+  color: rgba(26, 32, 53, 0.75);
+}
+.light-theme .sc-list li::before {
+  color: #0066aa;
+}
+.light-theme .sc-hint {
+  color: rgba(26, 32, 53, 0.45);
+}
+.light-theme .sc-tl-text {
+  color: rgba(26, 32, 53, 0.72);
+}
+.light-theme .sc-achievement-desc {
+  color: rgba(26, 32, 53, 0.65);
+}
+.light-theme .sc-tag {
+  background: rgba(0, 102, 170, 0.06);
+  border-color: rgba(0, 102, 170, 0.2);
+  color: #0066aa;
+}
+.light-theme .sc-link {
+  color: #0066aa;
+  border-color: rgba(0, 102, 170, 0.3);
+  background: rgba(0, 102, 170, 0.05);
+}
+.light-theme .sc-link:hover {
+  background: rgba(0, 102, 170, 0.12);
+}
+.light-theme .sc-dot-active {
+  background: #0066aa;
+  box-shadow: 0 0 6px rgba(0, 102, 170, 0.4);
+}
+.light-theme .sc-dot {
+  background: rgba(0, 0, 0, 0.15);
+}
+.light-theme .sc-stat-label {
+  color: rgba(26, 32, 53, 0.4);
+}
+
+/* ---- Mobile Responsive ---- */
+@media (max-width: 640px) {
+  .scroll-card-overlay {
+    width: calc(100vw - 24px);
+    max-height: 55vh;
+    padding: 14px 14px 10px;
+    border-radius: 10px;
+  }
+
+  .sc-title {
+    font-size: 1.05rem;
+  }
+
+  .sc-desc {
+    font-size: 0.8rem;
+  }
+
+  .sc-links {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-height: 600px) {
+  .scroll-card-overlay {
+    max-height: 48vh;
+    padding: 10px 14px 8px;
+  }
+}

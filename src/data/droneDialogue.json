@@ -1,0 +1,42 @@
+{
+  "landing": {
+    "welcome": "Welcome to Kiran's Data City. I'm your AI guide. Press H anytime for context."
+  },
+  "ai-research": {
+    "enter": "Entering the AI Research Zone. Kiran's most advanced AI projects are housed here.",
+    "predictive-maintenance": "This factory uses XGBoost to predict equipment failures with 98.05% accuracy. Click to inspect the system.",
+    "studybrain": "StudyBrain uses Multi-Modal RAG for intelligent learning. Watch the books transform into knowledge.",
+    "ai-music-remix": "The Audio Wave Building visualizes AI-generated music. Move your mouse to change the mood.",
+    "tourist-safety": "This digital map routes tourists through safe paths with real-time alerts."
+  },
+  "software-dev": {
+    "enter": "Welcome to the Software Development Zone. Full-stack applications built with React and modern APIs."
+  },
+  "experience": {
+    "enter": "The Experience District. Corporate towers representing Kiran's professional internships.",
+    "ibm-skillsbuild": "IBM SkillsBuild — where Kiran developed AI-powered cloud applications.",
+    "codetech": "Codetech IT Solutions — frontend development with 25% responsiveness improvement."
+  },
+  "achievement-stadium": {
+    "enter": "Welcome to the Achievement Stadium! The SIH 2025 Finalist trophy awaits."
+  },
+  "certification-highway": {
+    "enter": "Certification Highway. Billboards display verified credentials from IBM and Google Cloud."
+  },
+  "education": {
+    "enter": "The Education Sector. From Sasi Jr. College to ANITS University — the academic foundation."
+  },
+  "skills": {
+    "enter": "Look up! The Skill Constellation maps Kiran's technical expertise across the sky."
+  },
+  "ai-core": {
+    "enter": "You've reached the AI Core Tower — the heart of the city. Click to see the full profile."
+  },
+  "subway": {
+    "enter": "Welcome to the Timeline Subway. Ride through Kiran's career journey from 2021 to present."
+  },
+  "idle": {
+    "30s": "Still here? Try pressing ~ for the terminal, or H for more info about nearby buildings.",
+    "60s": "Tip: Double-click any building to zoom in. Press ESC to return."
+  }
+}

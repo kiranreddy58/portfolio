@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ibm-skillsbuild",
+    "company": "IBM SkillsBuild",
+    "role": "AI Cloud Intern",
+    "period": "Sep 2025 - Oct 2025",
+    "description": "Developed AI-based Music Remix application using digital signal processing and cloud-integrated workflows.",
+    "highlights": ["AI Music Remix App", "Cloud inference strategies", "Feature engineering", "Scalable deployment"],
+    "technologies": ["Python", "AI/ML", "Cloud", "DSP"]
+  },
+  {
+    "id": "codetech",
+    "company": "Codetech IT Solutions Pvt. Ltd.",
+    "role": "Frontend Intern",
+    "period": "Apr 2025 - May 2025",
+    "description": "Built frontend for Quiz, E-learning, Chat, and Portfolio applications using React and REST APIs.",
+    "highlights": ["25% UI responsiveness improvement", "React applications", "REST API integration", "Responsive layouts"],
+    "technologies": ["React", "REST APIs", "JavaScript", "CSS"]
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "color": "#00ffff",
+      "skills": [
+        { "name": "Python", "level": 90 },
+        { "name": "JavaScript", "level": 85 },
+        { "name": "C++", "level": 75 },
+        { "name": "C", "level": 70 },
+        { "name": "SQL", "level": 80 }
+      ]
+    },
+    {
+      "name": "Web & Backend",
+      "color": "#bf5af2",
+      "skills": [
+        { "name": "React", "level": 88 },
+        { "name": "Node.js", "level": 80 },
+        { "name": "Express", "level": 78 },
+        { "name": "FastAPI", "level": 85 },
+        { "name": "Socket.io", "level": 70 }
+      ]
+    },
+    {
+      "name": "AI / ML",
+      "color": "#0a84ff",
+      "skills": [
+        { "name": "XGBoost", "level": 88 },
+        { "name": "scikit-learn", "level": 85 },
+        { "name": "SHAP", "level": 80 },
+        { "name": "Random Forest", "level": 82 },
+        { "name": "SMOTE", "level": 78 }
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "color": "#ffffff",
+      "skills": [
+        { "name": "Git", "level": 90 },
+        { "name": "GitHub", "level": 88 },
+        { "name": "AWS", "level": 65 },
+        { "name": "n8n", "level": 60 }
+      ]
+    }
+  ],
+  "connections": [
+    ["Python", "scikit-learn"],
+    ["Python", "XGBoost"],
+    ["Python", "FastAPI"],
+    ["Python", "SHAP"],
+    ["scikit-learn", "XGBoost"],
+    ["scikit-learn", "Random Forest"],
+    ["scikit-learn", "SMOTE"],
+    ["XGBoost", "SHAP"],
+    ["JavaScript", "React"],
+    ["JavaScript", "Node.js"],
+    ["Node.js", "Express"],
+    ["Node.js", "Socket.io"],
+    ["React", "Node.js"],
+    ["Git", "GitHub"],
+    ["FastAPI", "React"],
+    ["AWS", "FastAPI"]
+  ]
+}

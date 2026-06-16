@@ -1,0 +1,18 @@
+[
+  {
+    "id": "anits",
+    "institution": "Anil Neerukonda Institute of Technology and Sciences (ANITS)",
+    "degree": "B.Tech in Computer Science (AI & ML)",
+    "period": "2023 - Present",
+    "score": "CGPA: 8.22/10",
+    "type": "university"
+  },
+  {
+    "id": "sasi",
+    "institution": "Sasi Jr. College, Tanuku",
+    "degree": "Intermediate (MPC)",
+    "period": "2021 - 2023",
+    "score": "Score: 947/1000",
+    "type": "college"
+  }
+]

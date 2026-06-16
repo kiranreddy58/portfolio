@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cyan: #00ffff;
+  --electric-blue: #0ea5e9;
+  --neon-purple: #a855f7;
+  --dark-bg: #050510;
+  --hologram-bg: rgba(10, 15, 30, 0.85);
+  --hologram-border: rgba(0, 255, 255, 0.3);
+  --terminal-green: #00ff41;
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Rajdhani', sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --hologram-glow: rgba(0, 255, 255, 0.1);
+  --hologram-link-hover: rgba(0, 255, 255, 0.05);
+  --hologram-text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+  --dot-inactive: rgba(255, 255, 255, 0.25);
+  --dot-label-inactive: rgba(255, 255, 255, 0.4);
+}
+
+.light-theme {
+  --cyan: #0066aa;
+  --electric-blue: #0ea5e9;
+  --neon-purple: #7e22ce;
+  --dark-bg: #eef4fc;
+  --hologram-bg: rgba(238, 244, 252, 0.9);
+  --hologram-border: rgba(0, 102, 170, 0.35);
+  --terminal-green: #15803d;
+  --text-primary: #0a0f1d;
+  --text-secondary: rgba(10, 15, 29, 0.75);
+  --hologram-glow: rgba(0, 102, 170, 0.05);
+  --hologram-link-hover: rgba(0, 102, 170, 0.08);
+  --hologram-text-shadow: none;
+  --dot-inactive: rgba(10, 15, 29, 0.25);
+  --dot-label-inactive: rgba(10, 15, 29, 0.45);
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cyan);
+  border-radius: 2px;
+}
+
+canvas {
+  display: block;
+}
+
+/* Scroll Tour System Styles */
+html.city-entered,
+body.city-entered,
+body.city-entered #root {
+  overflow-y: auto !important;
+  height: auto !important;
+}
+
+.scroll-wrapper {
+  pointer-events: none;
+}
+
+
+
+/* Scroll Navigation Dots */
+.scroll-dots-container {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.scroll-dot-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  cursor: pointer;
+  gap: 8px;
+  position: relative;
+  padding: 2px 0;
+}
+
+.scroll-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-dot-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  pointer-events: none;
+  order: -1; /* Place label on left of dot */
+}
+
+.scroll-dot-wrapper:hover .scroll-dot,
+.scroll-dot-wrapper.active .scroll-dot {
+  transform: scale(1.35);
+}
+
+.scroll-dot-wrapper:hover .scroll-dot-label,
+.scroll-dot-wrapper.active .scroll-dot-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+

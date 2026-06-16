@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sih-2025",
+    "title": "Smart India Hackathon 2025 Finalist",
+    "description": "Selected as finalist in India's largest hackathon organized by the Government of India.",
+    "date": "2025",
+    "type": "hackathon",
+    "icon": "trophy"
+  },
+  {
+    "id": "ibm-certification",
+    "title": "IBM/Edunet/AICTE AI Cloud Internship Certified",
+    "description": "Completed certified internship program in AI and Cloud technologies.",
+    "date": "2025",
+    "type": "certification",
+    "icon": "certificate"
+  }
+]

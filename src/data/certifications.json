@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ibm-ai",
+    "title": "Artificial Intelligence Fundamentals",
+    "issuer": "IBM SkillsBuild",
+    "color": "#0062ff",
+    "image": "/badges/artificial-intelligence-fundamentals by ibm skillbuilt.png"
+  },
+  {
+    "id": "google-docai",
+    "title": "Automate Data Capture at Scale with Document AI",
+    "issuer": "Google Cloud",
+    "color": "#4285f4",
+    "image": "/badges/automate-data-capture-at-scale-with-document-ai-ski by googlecloud.png"
+  },
+  {
+    "id": "google-genai",
+    "title": "Introduction to Generative AI",
+    "issuer": "Google Cloud",
+    "color": "#ea4335",
+    "image": "/badges/introduction to generative ai by google cloud.png"
+  },
+  {
+    "id": "google-ml",
+    "title": "Prepare Data for ML APIs on Google Cloud",
+    "issuer": "Google Cloud",
+    "color": "#34a853",
+    "image": "/badges/prepare-data-for-ml-apis-on-google-cloud-skill-badge by google clod.png"
+  }
+]
